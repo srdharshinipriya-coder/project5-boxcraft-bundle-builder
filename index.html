@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BoxCraft — Custom Gift & Desk Bundle Builder</title>
+  <link rel="stylesheet" href="css/style.css"
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-container">
+      <div class="logo">
+        <span class="box-icon">📦</span>
+        <h1>BoxCraft</h1>
+        <span class="badge">Bundle Builder</span>
+      </div>
+      <div class="progress-container">
+        <span class="progress-text">Box Capacity: <strong id="box-count">0 items</strong></span>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="progress-bar" style="width: 0%"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section class="catalog-section">
+      <div class="section-header">
+        <h2>Choose Items for Your Custom Box</h2>
+        <p>Pick items below to craft your personalized desk setup or gift package.</p>
+      </div>
+      <div class="products-grid" id="products-grid"></div>
+    </section>
+
+    <aside class="box-drawer">
+      <div class="drawer-header">
+        <h3>Your Custom Gift Box</h3>
+        <span class="item-badge" id="drawer-badge">0 Items</span>
+      </div>
+
+      <div class="box-contents" id="box-contents">
+        <div class="empty-state" id="empty-state">
+          <span class="empty-icon">🎁</span>
+          <p>Your box is empty</p>
+          <span>Select items from the catalog to build your custom box.</span>
+        </div>
+      </div>
+
+      <div class="drawer-footer">
+        <div class="price-row">
+          <span>Base Box Packaging</span>
+          <span class="price">Free</span>
+        </div>
+        <div class="price-row total-row">
+          <span>Total Price</span>
+          <span class="total-price" id="total-price">₹0</span>
+        </div>
+        <button class="checkout-btn" id="checkout-btn" disabled>
+          Review & Complete Box 🚀
+        </button>
+      </div>
+    </aside>
+  </main>
+
+  <div class="modal-overlay" id="checkout-modal">
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="modal-header">
+        <span class="modal-icon">🎉</span>
+        <h2>Your Box is Ready to Pack!</h2>
+        <p>Here's a preview of your custom BoxCraft bundle:</p>
+      </div>
+
+      <div class="modal-summary-list" id="modal-summary-list"></div>
+
+      <div class="modal-pricing">
+        <div class="summary-row">
+          <span>Items Count</span>
+          <span id="modal-item-count">0 items</span>
+        </div>
+        <div class="summary-row grand-total">
+          <span>Estimated Total</span>
+          <span id="modal-total-price">₹0</span>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="action-btn-secondary" id="modal-edit-btn">Keep Editing</button>
+        <button class="action-btn-primary" id="modal-confirm-btn">Confirm Order</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
